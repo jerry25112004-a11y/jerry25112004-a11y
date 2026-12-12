@@ -6,6 +6,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E11D48&center=true&vCenter=true&width=600&lines=I+build+full-stack+web+apps;Next.js+%7C+React+%7C+TypeScript;PostgreSQL+%2B+Prisma+on+the+backend" alt="Typing introduction" />
 </a>
 
+<br />
+
+<img src="./profile.jpeg" width="320" alt="M. Aitzaz Qamar speaking at a podium" />
+
+<br /><br />
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-e11d48?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-mu-lac-rqh6fw6k4l.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/jerry25112004-a11y)
 
@@ -26,9 +32,9 @@ I'm a web developer who enjoys turning ideas into complete, working products, fr
 
 <img src="https://skillicons.dev/icons?i=nodejs,prisma,postgres,dotnet,cs,git,github,vercel&perline=8" alt="Backend technologies and tools" />
 
-</div
-  <!-- Snake Game Repo View -->
+</div>
 
+<!-- Snake animation -->
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
